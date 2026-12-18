@@ -1,7 +1,7 @@
 [user]
   name = maltry
   email = 44295761+maltry@users.noreply.github.com
-  signingkey = 23F03A2F8EF2B83D
+	signingkey = 18E28E1703461711
 [core]
   autocrlf = input
   excludesfile = ~/.gitignore_global
@@ -38,3 +38,5 @@
 [maintenance]
   auto = true
 
+[init]
+	defaultBranch = main

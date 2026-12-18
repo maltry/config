@@ -38,5 +38,8 @@ bindings = [
   { key = "Left",  mods = "Command", chars = "\u001bOH" },
   { key = "Right", mods = "Command", chars = "\u001bOF" },
 
-  { key = "Backspace", mods = "Command", chars = "\u0015" }  # sends Ctrl+U
+  { key = "Backspace", mods = "Command", chars = "\u0015" },  # sends Ctrl+U
+
+  # Shift + Enter = newline in Claude Code
+  { key = "Return", mods = "Shift", chars = "\u001b\r" }
 ]
